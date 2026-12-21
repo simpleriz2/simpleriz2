@@ -12,9 +12,8 @@ I build web applications and AI tools with **Python, TypeScript and Rust**. My w
 | [FastSpeak](https://fastspeak.su/) | I integrated Drisp into the microphone pipeline of a team-built voice chat prototype. A Rust audio engine runs the noise suppression model locally on Windows and in the browser via WebAssembly. |
 | [GTU Hub](https://bunny.ge/hub) | I worked on a student-built university assistant that answers questions using campus information. I integrated retrieval with OpenAI and self-hosted Qwen models and fine-tuned speech recognition for Georgian. |
 
-## Code to explore
+## Public code
 
-- **[EdTaskBoard](https://github.com/simpleriz2/EdTaskBoard)** — See how a shared whiteboard [syncs drawing records with Yjs](https://github.com/simpleriz2/EdTaskBoard/blob/main/app/src/hooks/useYjsStore.ts) and how participants [connect over WebRTC](https://github.com/simpleriz2/EdTaskBoard/blob/main/app/src/hooks/useWebRTC.ts).
 - **[EdTask2](https://github.com/simpleriz2/EdTask2)** — An earlier public version of EdTask. Explore the [PostgreSQL schema](https://github.com/simpleriz2/EdTask2/blob/main/lib/schema.ts) and [file storage layer](https://github.com/simpleriz2/EdTask2/blob/main/lib/storage.ts).
 
 ## How I work
